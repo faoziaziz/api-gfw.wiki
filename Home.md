@@ -16,4 +16,19 @@
 |10|track| float|
 |11|pdop| float|
 
+## Constructor 
+GpsData(
+        String id, 
+        String Device, 
+        String DateStamp,
+        Float online,
+        Float status,
+        Float satelites_used,
+        Float mode,
+        Float time,
+        Float Latitude, 
+        Float Longitude,
+        Float altitude,
+        Float speed,
+        Float track, Float pdop)
 
